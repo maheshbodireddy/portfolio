@@ -81,7 +81,7 @@ nav a{transition:color .3s}nav a:hover{opacity:1;color:var(--glow)}nav a[aria-cu
 .steps{display:grid;border-top:2px solid var(--ink)}
 .steps button{display:grid;grid-template-columns:8.2em minmax(0,1fr);gap:4px 16px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:9px 12px;min-height:48px;align-items:center;font-size:15px;line-height:1.35;transition:background .25s,color .25s}
 .steps b{font:600 17px/1.2 var(--disp)}
-.steps button:hover:not([aria-pressed=true]){background:var(--die)}.steps [aria-pressed=true],.steps [aria-pressed=true]:hover{background:var(--glow);color:#0b0b0c;border-radius:12px;box-shadow:0 0 22px #ff4b5580}
+.steps button:hover:not([aria-pressed=true]){background:var(--die)}.steps [aria-pressed=true],.steps [aria-pressed=true]:hover{background:var(--glow);color:#0b0b0c;border-radius:12px;box-shadow:0 0 22px #ff4b5580}.steps [aria-pressed=true] *,.steps [aria-pressed=true]:hover *{color:#0b0b0c}
 #flow .side{display:grid;gap:18px;justify-items:center}
 @media(max-width:520px){.steps button{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){#flow .side{order:-1}}
